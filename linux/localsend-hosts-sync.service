@@ -1,0 +1,13 @@
+[Unit]
+Description=LocalSend Hosts Sync
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/env python3 /usr/local/bin/localsend-hosts-sync
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
