@@ -1,0 +1,15 @@
+<service>
+  <id>localsend-hosts-sync</id>
+  <name>LocalSend Hosts Sync</name>
+  <description>Discover LocalSend devices and synchronize the Windows hosts file.</description>
+  <executable>%BASE%\app\localsend-hosts-sync-core.exe</executable>
+  <workingdirectory>%BASE%\app</workingdirectory>
+  <startmode>Automatic</startmode>
+  <logpath>%BASE%\logs</logpath>
+  <log mode="roll-by-size">
+    <sizeThreshold>10240</sizeThreshold>
+    <keepFiles>8</keepFiles>
+  </log>
+  <onfailure action="restart" delay="5 sec"/>
+  <stoptimeout>5 sec</stoptimeout>
+</service>

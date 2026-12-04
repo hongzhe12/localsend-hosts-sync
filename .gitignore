@@ -1,0 +1,11 @@
+# Runtime output
+logs/
+*.log
+
+# Local test and backup files
+*.bak
+*.tmp
+__pycache__/
+
+# Archives are generated outside this directory
+*.zip
