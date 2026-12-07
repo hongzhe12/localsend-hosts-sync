@@ -9,3 +9,8 @@ __pycache__/
 
 # Archives are generated outside this directory
 *.zip
+
+# Windows distribution binaries
+windows/app/
+windows/localsend-hosts-sync.exe
+windows/SHA256SUMS.txt
