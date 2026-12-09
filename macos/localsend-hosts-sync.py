@@ -3,6 +3,7 @@ import json
 import os
 import re
 import socket
+from datetime import datetime
 from pathlib import Path
 
 GROUP, PORT = "224.0.0.167", 53317
@@ -41,4 +42,4 @@ while True:
         "\n".join([line for line in lines if line not in old] + [target]) + "\n",
         encoding="utf-8",
     )
-    print(f"Updated hosts: {ip} -> {hostname}", flush=True)
+    print(f"{datetime.now():%Y-%m-%d %H:%M:%S} Updated hosts: {ip} -> {hostname}", flush=True)
